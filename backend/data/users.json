@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1776884797295",
+    "username": "test01",
+    "password": "$2b$10$/Vq52alRZEhVo7Bdc9WBdupmLqNm.DYEeoCGOZNfpONp.tpq9Shfq",
+    "role": "user"
+  },
+  {
+    "id": "1776885303781",
+    "username": "test02",
+    "password": "$2b$10$2E827hNXj62v8GWSCY5gVu0ilG6URilw.soFfM5SXvKGUG8nWh0TO",
+    "role": "user"
+  },
+  {
+    "id": "1776886029518",
+    "username": "test012",
+    "password": "$2b$10$BCshneDSCXPMo0WbZ0YsN.i8MmJgQMaowVWqZ5EdjlW.zF7ogErfm",
+    "role": "user"
+  },
+  {
+    "id": "1776888276390",
+    "username": "test3",
+    "password": "$2b$10$KV.uWjjsrRB.fZs1YAQKNuRhGGAN.McI16HUHXx5P/QQzb0HnUPmK",
+    "role": "user"
+  }
+]

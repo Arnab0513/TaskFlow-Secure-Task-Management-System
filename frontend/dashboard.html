@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Secure | Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- PROFESSIONAL HEADER -->
+        <div class="header-section">
+            <div class="header-title">
+                <h1>My Workspace</h1>
+                <p id="userInfo">Securing session...</p>
+            </div>
+            <button id="logoutBtn" class="btn-secondary">Sign Out</button>
+        </div>
+
+        <!-- REFINED TASK FORM -->
+        <div class="card">
+            <div class="card-header">
+                📝 Create Secure Task
+            </div>
+            <div id="alert" class="alert alert-error"></div>
+            
+            <form id="taskForm">
+                <input type="text" id="title" placeholder="What needs to be done?" required>
+                <textarea id="description" placeholder="Add specific notes or details here..." rows="3" required></textarea>
+                <button type="submit" id="addTaskBtn" class="btn-primary">
+                    <span>➕</span> Create Task
+                </button>
+            </form>
+        </div>
+
+        <!-- TASK LIST AREA -->
+        <div id="tasks-container">
+            <!-- Professional grid items loaded here -->
+            <div style="text-align:center; padding: 40px; color: var(--text-muted);">
+                Analyzing task flow...
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

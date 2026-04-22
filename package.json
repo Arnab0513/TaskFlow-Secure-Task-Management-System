@@ -1,0 +1,10 @@
+{
+  "name": "task-manager-project",
+  "version": "1.0.0",
+  "description": "Full-stack Task Management System",
+  "scripts": {
+    "start": "node backend/app.js & sleep 2 && npx -y serve -l 3000 frontend",
+    "backend": "cd backend && npm start",
+    "frontend": "npx -y serve -l 3000 frontend"
+  }
+}
